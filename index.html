@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Task Form -->
+  <form class="task-form">
+    <input type="text" id="task-title" placeholder="Task Title" required />
+    <input type="text" id="task-desc" placeholder="Description" required />
+    <button type="submit">Add Task</button>
+  </form>
+
+  <!-- Kanban Columns -->
+  <div class="board">
+    <div class="column" id="todo"><h3>To Do</h3></div>
+    <div class="column" id="in-progress"><h3>In Progress</h3></div>
+    <div class="column" id="done"><h3>Done</h3></div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
